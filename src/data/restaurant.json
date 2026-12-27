@@ -7,16 +7,24 @@
   "instagram": "",
   "hours": [
     {
-      "days": "Lundi au vendredi",
-      "time": ""
+      "days": "Lundi et mardi",
+      "time": "Midi – 22h"
     },
     {
-      "days": "Samedi",
-      "time": ""
+      "days": "Mercredi",
+      "time": "Fermé"
+    },
+    {
+      "days": "Jeudi",
+      "time": "Midi – 22h"
+    },
+    {
+      "days": "Vendredi et samedi",
+      "time": "Midi – 23h"
     },
     {
       "days": "Dimanche",
-      "time": ""
+      "time": "Midi – 22h"
     }
   ]
 }

@@ -21,6 +21,10 @@
       "name": "Glaces"
     },
     {
+      "id": "33e339d1-2535-4268-bb05-695f8fb3c94f",
+      "name": "Sorbets"
+    },
+    {
       "id": "2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51",
       "name": "Les petits gourmands du B42"
     },
@@ -39,10 +43,6 @@
     {
       "id": "7f011afc-8dc8-4167-b782-1680cd334055",
       "name": "Poke bowls"
-    },
-    {
-      "id": "33e339d1-2535-4268-bb05-695f8fb3c94f",
-      "name": "Sorbets"
     },
     {
       "id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
@@ -202,9 +202,9 @@
     },
     {
       "id": "956b7a90-619e-4346-a54a-2099d192a35b",
-      "name": "Tagliata de bœuf",
-      "name_en": "Beef tagliata",
-      "description": "",
+      "name": "Tagliata de bœuf, roquette & copeaux de parmesan",
+      "name_en": "Beef tagliata with rocket & Parmesan shavings",
+      "description": "Bœuf grillé en fines tranches, purée onctueuse de patate douce, petits légumes de saison.\n\nThinly sliced grilled beef, silky sweet potato purée, seasonal vegetables.",
       "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
       "price": 850,
       "image": null,
@@ -242,8 +242,8 @@
     },
     {
       "id": "5d0a56f5-f850-4436-abd5-f889381e4767",
-      "name": "Salmi d’agneau",
-      "name_en": "Lamb salmi",
+      "name": "Salmi de cerf",
+      "name_en": "Venison salmi",
       "description": "Cerf mijoté aux épices mauriciennes, riz blanc, lentilles, achards et rougail.\n\nVenison cooked with Mauritian spices, steamed rice, lentils, pickles and rougail.",
       "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
       "price": 790,
@@ -286,7 +286,7 @@
       "name_en": "Pineapple cheesecake",
       "description": "",
       "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
-      "price": null,
+      "price": 320,
       "image": null,
       "is_available": true
     },
@@ -296,7 +296,7 @@
       "name_en": "Mango & coconut tiramisu",
       "description": "",
       "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
-      "price": null,
+      "price": 320,
       "image": null,
       "is_available": true
     },
@@ -306,7 +306,7 @@
       "name_en": "Banana crème brûlée",
       "description": "",
       "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
-      "price": null,
+      "price": 290,
       "image": null,
       "is_available": true
     },
@@ -316,7 +316,7 @@
       "name_en": "Mango & vanilla rice pudding",
       "description": "",
       "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
-      "price": null,
+      "price": 250,
       "image": null,
       "is_available": true
     },
@@ -326,7 +326,7 @@
       "name_en": "Tropical fruit carpaccio",
       "description": "",
       "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
-      "price": null,
+      "price": 250,
       "image": null,
       "is_available": true
     },
@@ -336,7 +336,7 @@
       "name_en": "Chocolate fondant with passion fruit",
       "description": "",
       "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
-      "price": null,
+      "price": 350,
       "image": null,
       "is_available": true
     },
@@ -604,7 +604,7 @@
       "id": "7ace985f-1678-453f-9784-e5a7556b8d4f",
       "name": "Poke Bowl Saumon",
       "name_en": "Salmon Poke Bowl",
-      "description": "",
+      "description": "Saumon mariné au soja et gingembre, riz sushi, concombre, carottes, chou rouge, edamame, oignons nouveaux, graines de sésame et sauce soja-citron vert.\n\nMarinated salmon with soy sauce and ginger, sushi rice, cucumber, carrots, red cabbage, edamame, spring onions, sesame seeds and soy-lime dressing.",
       "category_id": "7f011afc-8dc8-4167-b782-1680cd334055",
       "price": 790,
       "image": null,

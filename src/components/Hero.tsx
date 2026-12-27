@@ -6,7 +6,7 @@ export function Hero() {
           <use href="#b42" width="2370" height="2640" />
         </svg>
         <h1>B42 Restaurant</h1>
-        <p>Saveurs mauriciennes et cuisine du monde</p>
+        <p>Cuisine du monde aux accents mauriciens</p>
         <a className="go" href="#menu">
           Voir la carte
         </a>

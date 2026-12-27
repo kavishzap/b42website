@@ -10,12 +10,12 @@ const CATEGORIES = {
   'f973f111-1b1a-4e05-b83c-23af3e868220': 'Plats principaux',
   'fcaacd1a-ea55-455d-b1c1-a8821ccc7511': 'Desserts',
   '7124ae11-e8ba-41d7-b2f3-e795f6d523f6': 'Glaces',
+  '33e339d1-2535-4268-bb05-695f8fb3c94f': 'Sorbets',
   '2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51': 'Les petits gourmands du B42',
   'dacec9be-da8f-4e4f-837c-a7d75024183e': 'Nos crêpes',
   'ca26b836-92d0-450e-bc69-fb737ba0610c': 'Nos gâteaux',
   '41e481c4-8ca1-4f4f-857d-5b6752b7261d': 'Tapas | À partager',
   '7f011afc-8dc8-4167-b782-1680cd334055': 'Poke bowls',
-  '33e339d1-2535-4268-bb05-695f8fb3c94f': 'Sorbets',
   '3d3889c0-1e9a-4cdd-946c-65de28818e70': 'Sandwiches',
 }
 const EXCLUDED = new Set(['e6bc43d7-20fd-4849-b10c-8d0facd0f748'])

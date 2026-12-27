@@ -21,6 +21,11 @@ export function App() {
           {sections.map((section) => (
             <section key={section.id} id={section.id}>
               <h2>{section.name}</h2>
+              {section.note && (
+                <p className="section-note">
+                  {section.note.fr} <i lang="en">/ {section.note.en}</i>
+                </p>
+              )}
               <ul>
                 {section.dishes.map((dish) => (
                   <DishItem key={dish.id} dish={dish} sectionName={section.name} />

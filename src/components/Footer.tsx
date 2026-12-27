@@ -21,7 +21,7 @@ export function Footer() {
       <div className="cols">
         <div className="brand">
           <Logo />
-          <p>Saveurs mauriciennes et cuisine du monde.</p>
+          <p>Cuisine du monde aux accents mauriciens.</p>
           <p className="note">Allergie ou régime particulier ? Prévenez notre équipe avant de commander.</p>
         </div>
         <div>
@@ -37,11 +37,14 @@ export function Footer() {
         </div>
         <div>
           <h2>Horaires</h2>
-          <ul>
+          <dl className="hours">
             {hours.map(({ days, time }) => (
-              <Line key={days} label={days} value={time} />
+              <div key={days}>
+                <dt>{days}</dt>
+                <dd>{time || <span className="todo">À compléter</span>}</dd>
+              </div>
             ))}
-          </ul>
+          </dl>
         </div>
       </div>
       <div className="legal">
