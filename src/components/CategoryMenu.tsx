@@ -37,18 +37,22 @@ export function MobileMenu({ currentId, visible }: { currentId: string | null; v
 
   return (
     <>
-      <button
-        id="open"
-        type="button"
-        className={visible ? 'on' : undefined}
-        aria-haspopup="dialog"
-        onClick={() => sheet.current?.showModal()}
-      >
-        <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-          <path d="M1 1h18M1 7h18M1 13h11" />
-        </svg>
-        <span>{current?.name ?? 'La carte'}</span>
-      </button>
+      <div className={visible ? 'dock on' : 'dock'}>
+        <button id="open" type="button" aria-haspopup="dialog" onClick={() => sheet.current?.showModal()}>
+          <span className="icon">
+            <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              <path d="M1 1h18M1 7h18M1 13h11" />
+            </svg>
+          </span>
+          <span className="label">
+            <small>La carte</small>
+            <span key={current?.id}>{current?.name ?? 'Choisir une catégorie'}</span>
+          </span>
+          <svg className="chevron" viewBox="0 0 14 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M1 7l6-6 6 6" />
+          </svg>
+        </button>
+      </div>
       <dialog
         id="sheet"
         ref={sheet}
