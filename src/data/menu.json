@@ -1,0 +1,724 @@
+{
+  "categories": [
+    {
+      "id": "3c8a0517-60ec-40a5-b71a-3ffef76dcdde",
+      "name": "Starters / Entrées"
+    },
+    {
+      "id": "ef8bec2e-1a52-41b6-b9b1-37dceee2e5ce",
+      "name": "Salades"
+    },
+    {
+      "id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "name": "Plats principaux"
+    },
+    {
+      "id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "name": "Desserts"
+    },
+    {
+      "id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "name": "Glaces"
+    },
+    {
+      "id": "2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51",
+      "name": "Les petits gourmands du B42"
+    },
+    {
+      "id": "dacec9be-da8f-4e4f-837c-a7d75024183e",
+      "name": "Nos crêpes"
+    },
+    {
+      "id": "ca26b836-92d0-450e-bc69-fb737ba0610c",
+      "name": "Nos gâteaux"
+    },
+    {
+      "id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "name": "Tapas | À partager"
+    },
+    {
+      "id": "7f011afc-8dc8-4167-b782-1680cd334055",
+      "name": "Poke bowls"
+    },
+    {
+      "id": "33e339d1-2535-4268-bb05-695f8fb3c94f",
+      "name": "Sorbets"
+    },
+    {
+      "id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "name": "Sandwiches"
+    }
+  ],
+  "items": [
+    {
+      "id": "e7cc78ee-b3d7-499e-aba2-53584000577f",
+      "name": "Tataki de thon de l’océan Indien",
+      "name_en": "Indian Ocean tuna tataki",
+      "description": "Thon snacké en croûte de sésame, pickles d’oignons rouges, crémeux de soja citronné, herbes fraîches.\nSeared tuna with sesame crust, pickled red onions, lemon soy cream, fresh herbs.",
+      "category_id": "3c8a0517-60ec-40a5-b71a-3ffef76dcdde",
+      "price": 490,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "7c27dd33-f4ee-47fc-ae0b-08760a49311a",
+      "name": "Burrata tropicale B42",
+      "name_en": "B42 tropical burrata",
+      "description": "Burrata crémeuse, tomates cerises de saison, roquette, pesto de basilic au combava, noix de cajou torréfiées et pain grillé.\n\nCreamy burrata, seasonal cherry tomatoes, rocket, kaffir lime pesto, roasted cashew nuts and toasted bread.",
+      "category_id": "3c8a0517-60ec-40a5-b71a-3ffef76dcdde",
+      "price": 550,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "a6279407-0c9b-4709-9875-4438149448cc",
+      "name": "Carpaccio de Boeuf",
+      "name_en": "Beef carpaccio",
+      "description": "Fines tranches de boeuf, roquette, copeaux de parmesan, tomates semi-sechees fait maison, vinaigrette moutard a l'ancienne",
+      "category_id": "3c8a0517-60ec-40a5-b71a-3ffef76dcdde",
+      "price": 490,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "75f29a8d-b8e0-4eb1-8cb3-96a1f5801a2a",
+      "name": "Mille-feuille de betterave & chèvre",
+      "name_en": "Beetroot & goat cheese mille-feuille",
+      "description": "Betteraves marinées, chèvre frais, roquette, noisettes torréfiées, miel mauricien et réduction balsamique.\n\nMarinated beetroot, fresh goat cheese, rocket, roasted hazelnuts, Mauritian honey and balsamic reduction.",
+      "category_id": "3c8a0517-60ec-40a5-b71a-3ffef76dcdde",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "d4b6bf16-10a3-4d6c-95d9-e2fae59198a0",
+      "name": "Carpaccio de saumon aux agrumes & pickles d’oignons rouges",
+      "name_en": "Salmon carpaccio with citrus & pickled red onions",
+      "description": "Fines tranches de saumon frais, fraîcheur des agrumes, pickles d’oignons rouges, baies roses, huile d’olive vierge et touches de coriandre fraîche.\n\nDelicate slices of fresh salmon, zesty citrus, pickled red onions, pink peppercorns, extra virgin olive oil and fresh coriander.",
+      "category_id": "3c8a0517-60ec-40a5-b71a-3ffef76dcdde",
+      "price": 590,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "2a7dbd46-0c0b-470d-9883-0c6221cc38d5",
+      "name": "Salade fraîcheur",
+      "name_en": "Fresh salad",
+      "description": "Mesclun croquant, jambon fumé, pastèque, concombre, tomates cerises, avocat, noix de cajou torréfiées et vinaigrette au miel mauricien.\n\nCrispy mixed leaves, smoked ham, watermelon, cucumber, cherry tomatoes, avocado, roasted cashew nuts and Mauritian honey dressing.",
+      "category_id": "ef8bec2e-1a52-41b6-b9b1-37dceee2e5ce",
+      "price": 550,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "2db7d110-2648-4972-ac0b-45e88a8f6bfe",
+      "name": "Salade façon César au poulet tandoori",
+      "name_en": "Tandoori chicken Caesar-style salad",
+      "description": "Salade romaine, poulet tandoori grillé, copeaux de parmesan, croûtons maison, œuf parfumé et sauce au yaourt, ail et citron.\n\nRomaine lettuce, grilled tandoori chicken, parmesan shavings, homemade croutons, seasoned egg and a creamy yoghurt, garlic and lemon dressing.",
+      "category_id": "ef8bec2e-1a52-41b6-b9b1-37dceee2e5ce",
+      "price": 450,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "c393027f-a050-4c01-8a1e-427254b6099c",
+      "name": "Salade B42",
+      "name_en": "B42 salad",
+      "description": "Jeunes pousses, cœur de palmiste, marlin fumé, mangue fraîche, tomates cerises, avocat, pickles d’oignons rouges, noix de cajou torréfiées et vinaigrette passion-citron.\n\nBaby leaves, hearts of palm, smoked marlin, fresh mango, cherry tomatoes, avocado, pickled red onions, roasted cashew nuts and passion-lemon dressing.",
+      "category_id": "ef8bec2e-1a52-41b6-b9b1-37dceee2e5ce",
+      "price": 650,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "b4e46969-d2eb-428a-91e8-50f8d5926895",
+      "name": "Poke Bowl Thon",
+      "name_en": "Tuna Poke Bowl",
+      "description": "Thon mariné au soja et gingembre, riz sushi, concombre, carottes, chou rouge, edamame, oignons nouveaux, graines de sésame et sauce soja-citron vert.\n\nMarinated tuna with soy sauce and ginger, sushi rice, cucumber, carrots, red cabbage, edamame, spring onions, sesame seeds and soy-lime dressing.",
+      "category_id": "7f011afc-8dc8-4167-b782-1680cd334055",
+      "price": 650,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "1cca70f4-2c34-4f81-918f-705e01369f07",
+      "name": "Poke Bowl Poulet",
+      "name_en": "Chicken Poke Bowl",
+      "description": "Poulet grillé façon teriyaki, riz sushi, concombre, carottes, chou rouge, edamame, oignons nouveaux, graines de sésame et sauce teriyaki maison.\n\nGrilled chicken with homemade teriyaki sauce, sushi rice, cucumber, carrots, red cabbage, edamame, spring onions, sesame seeds and homemade teriyaki dressing.",
+      "category_id": "7f011afc-8dc8-4167-b782-1680cd334055",
+      "price": 590,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "44746ce5-2abc-45c0-9e5e-1f642677ff21",
+      "name": "Poke Bowl Végétarien",
+      "name_en": "Vegetarian Poke Bowl",
+      "description": "Tofu mariné et doré, riz sushi, concombre, carottes, chou rouge, edamame, oignons nouveaux, graines de sésame et sauce soja-citron vert.\n\nMarinated and pan-seared tofu, sushi rice, cucumber, carrots, red cabbage, edamame, spring onions, sesame seeds and soy-lime dressing.",
+      "category_id": "7f011afc-8dc8-4167-b782-1680cd334055",
+      "price": 450,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "0443cc51-37c6-47d3-bcc6-f66506926e11",
+      "name": "Tagliatelles au vindaye de poisson",
+      "name_en": "Fish vindaye tagliatelle",
+      "description": "Poisson du jour mariné façon vindaye, tomates cerises, herbes fraîches.\n\nFresh fish marinated in vindaye style, cherry tomatoes, fresh herbs.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 650,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "82757aa9-be8c-4b39-b103-6304ee86a24a",
+      "name": "Linguine aux crevettes curry rouge & lait de coco",
+      "name_en": "Prawn linguine with red curry & coconut milk",
+      "description": "Crevettes sautées, curry rouge, lait de coco, citronnelle, gingembre, basilic thaï.\n\nSautéed prawns, red curry, coconut milk, lemongrass, ginger, Thai basil.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 750,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "242e3645-d885-4867-886d-e556fe62c74d",
+      "name": "Penne au poulet grillé & parmesan",
+      "name_en": "Grilled chicken penne with parmesan",
+      "description": "Poulet mariné aux épices mauriciennes, sauce crémeuse au parmesan, tomates confites, roquette.\n\nChicken marinated with Mauritian spices, creamy parmesan sauce, candied tomatoes, rocket.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 650,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "adf1c718-111a-4627-adde-69b2178caa36",
+      "name": "Camaron grillé, riz créole",
+      "name_en": "Grilled prawns with Creole rice",
+      "description": "Gros camarons grillés, riz créole parfumé, légumes croquants, beurre aux herbes.\n\nGrilled king prawns, fragrant Creole rice, crunchy vegetables, herb butter.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 1650,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "956b7a90-619e-4346-a54a-2099d192a35b",
+      "name": "Tagiata de Boeuf",
+      "name_en": "Tagiata de Boeuf",
+      "description": "",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 850,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "cb307883-2a90-4ca8-9178-b0298157776a",
+      "name": "Souris d’agneau confite",
+      "name_en": "Slow-cooked lamb shank",
+      "description": "Souris d’agneau mijotée, jus parfumé, écrasé de pommes de terre, légumes rôtis.\n\nSlow-cooked lamb shank, flavoured jus, mashed potatoes, roasted vegetables.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 1390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "fe818bbb-8531-4b3a-8bb1-f0b31cd20743",
+      "name": "Langouste grillée aux saveurs mauriciennes",
+      "name_en": "Grilled lobster with Mauritian flavours",
+      "description": "Langouste grillée, beurre citronné aux herbes, riz créole, légumes de saison, sauce vierge tropicale.\n\nGrilled lobster, lemon herb butter, Creole rice, seasonal vegetables, tropical salsa.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 2100,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "37b66adf-e99e-4eef-b40f-084ac83dd8b6",
+      "name": "Curry poulet & crevettes",
+      "name_en": "Chicken & prawn curry",
+      "description": "Curry parfumé au lait de coco, riz basmati, achards maison, papadum.\n\nFragrant curry with coconut milk, basmati rice, homemade pickles, papadum.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 750,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "5d0a56f5-f850-4436-abd5-f889381e4767",
+      "name": "Salmi de Agneau",
+      "name_en": "Lamb salmi",
+      "description": "Cerf mijoté aux épices mauriciennes, riz blanc, lentilles, achards et rougail.\n\nVenison cooked with Mauritian spices, steamed rice, lentils, pickles and rougail.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 790,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "a643974b-462a-4f59-a3a8-bc24523fd0d5",
+      "name": "L’Assiette du Pêcheur",
+      "name_en": "Fisherman's Platter – For 2 People",
+      "description": "Langouste grillée, filet de poisson, calamar, gambas, servis avec riz créole, légumes de saison, sauce citronnée aux herbes et beurre à l’ail.\n\nGrilled lobster, fish fillet, calamari, prawns, served with Creole rice, seasonal vegetables, lemon herb sauce and garlic butter.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 3900,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "752910c5-f669-405b-ab1a-3ce1e40af4d2",
+      "name": "Curry vert de légumes",
+      "name_en": "Green vegetable curry",
+      "description": "Légumes de saison, curry vert, lait de coco, riz parfumé, herbes fraîches.\n\nSeasonal vegetables, green curry, coconut milk, fragrant rice, fresh herbs.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 490,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "d2da2851-d3c6-4b55-8463-397510834356",
+      "name": "Risotto forestier",
+      "name_en": "Wild mushroom risotto",
+      "description": "Champignons sautés, parmesan, roquette, huile de truffe.\n\nSautéed mushrooms, parmesan, rocket, truffle oil.",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 550,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "2ce51f5f-5954-4af5-a8bd-10a5d8ed337d",
+      "name": "Cheesecake à l’ananas",
+      "name_en": "Pineapple cheesecake",
+      "description": "",
+      "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "price": null,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "216285ea-e5df-4f2a-90f0-fe1533de1ecc",
+      "name": "Tiramisu mangue & coco",
+      "name_en": "Mango & coconut tiramisu",
+      "description": "",
+      "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "price": null,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "af305cca-6335-4a9f-8e56-4ac1563f6718",
+      "name": "Crème brûlée à la banane",
+      "name_en": "Banana crème brûlée",
+      "description": "",
+      "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "price": null,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "39b922b9-f3f5-4750-a384-b98fa5a172b9",
+      "name": "Riz au lait mangue & vanille",
+      "name_en": "Mango & vanilla rice pudding",
+      "description": "",
+      "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "price": null,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "4e1fda0c-0d2c-4f06-b7ac-a4d61a0cf2c5",
+      "name": "Carpaccio de fruits tropicaux",
+      "name_en": "Tropical fruits carpaccio",
+      "description": "",
+      "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "price": null,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "3a807b12-ecbc-4f42-a5e9-12df169fe9ba",
+      "name": "Fondant chocolat cœur passion",
+      "name_en": "Chocolate fondant with passion fruit",
+      "description": "",
+      "category_id": "fcaacd1a-ea55-455d-b1c1-a8821ccc7511",
+      "price": null,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "99f0d705-69b6-43f7-a6bf-4d97170bc123",
+      "name": "Glaces Vanille de Maurice",
+      "name_en": "Mauritian vanilla",
+      "description": "",
+      "category_id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "e29f5d1a-ab2e-419b-a2a0-f9bbd508cc69",
+      "name": "Glaces Café",
+      "name_en": "Coffee",
+      "description": "",
+      "category_id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "74301def-19c0-4d66-a42d-6339a21d0b0b",
+      "name": "Glaces Chocolat",
+      "name_en": "Chocolate",
+      "description": "",
+      "category_id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "f6ef5e00-d95b-42d1-9e42-46e4584381e1",
+      "name": "Glaces Menthe chocolat",
+      "name_en": "Mint chocolate chip",
+      "description": "",
+      "category_id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "7549a8b6-ee23-4cfb-b2df-31d838194d9b",
+      "name": "Glaces Kulfi (spécialité mauricienne)",
+      "name_en": "Kulfi (Mauritian speciality)",
+      "description": "",
+      "category_id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "0b00e01f-de16-4644-8256-8bd84b3cc556",
+      "name": "SORBETS Ananas",
+      "name_en": "Pineapple",
+      "description": "",
+      "category_id": "33e339d1-2535-4268-bb05-695f8fb3c94f",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "713744e0-5ad3-4e38-b50b-852e787a6224",
+      "name": "SORBETS Passion",
+      "name_en": "Passion fruit",
+      "description": "",
+      "category_id": "33e339d1-2535-4268-bb05-695f8fb3c94f",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "5a56cd7b-5845-4dd6-a33b-9aea2ed14bcb",
+      "name": "SORBETS Citron",
+      "name_en": "Lime",
+      "description": "",
+      "category_id": "33e339d1-2535-4268-bb05-695f8fb3c94f",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "280c9a09-3ff8-45d6-9629-16ebd1af447f",
+      "name": "Poulet pané à l’anglaise",
+      "name_en": "Crispy chicken",
+      "description": "Nuggets de poulet dorés, accompagnés de frites maison.\n\nGolden chicken nuggets, served with homemade fries",
+      "category_id": "2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "22c88684-fd19-4597-9f9d-eb47c69022c3",
+      "name": "Pâtes à la sauce de votre choix",
+      "name_en": "Pasta with your choice of sauce",
+      "description": "Pâtes au choix, sauce tomate maison ou crème de parmesan.\n\nPasta of your choice, homemade tomato sauce or creamy parmesan sauce.",
+      "category_id": "2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "fd81eb85-22b6-438c-9f74-40edbd1adaf6",
+      "name": "Filet de poisson croustillant",
+      "name_en": "Crispy breaded fish fillet",
+      "description": "Filet de poisson pané, accompagné de frites maison ou de légumes de saison.\n\nBreaded fish fillet, served with homemade fries or seasonal vegetables.",
+      "category_id": "2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "5f1e7240-49b1-4b85-b42f-44a3f607609d",
+      "name": "La petite douceur",
+      "name_en": "A Sweet Treat",
+      "description": "Une boule de glace au choix : vanille, chocolat, fraise, mangue, coco ou citron vert.\n\nOne scoop of ice cream of your choice: vanilla, chocolate, strawberry, mango, coconut or lime.",
+      "category_id": "2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "591352fb-c089-4e18-a407-599e727a2095",
+      "name": "La Classique",
+      "name_en": "Sugar crêpe",
+      "description": "Crêpe sucrée.\n\nSugar crêpe.",
+      "category_id": "dacec9be-da8f-4e4f-837c-a7d75024183e",
+      "price": 150,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "f0d34a1b-b126-437c-ae67-937b1d9c1d12",
+      "name": "La Noisette",
+      "name_en": "Nutella crêpe",
+      "description": "Crêpe au Nutella.\n\nNutella crêpe.",
+      "category_id": "dacec9be-da8f-4e4f-837c-a7d75024183e",
+      "price": 220,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "7852daf8-2711-459e-b2d5-4a907fb3cfc7",
+      "name": "La Neige",
+      "name_en": "White chocolate crêpe",
+      "description": "Crêpe au chocolat blanc.\n\nWhite chocolate crêpe.",
+      "category_id": "dacec9be-da8f-4e4f-837c-a7d75024183e",
+      "price": 220,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "49177ef5-c29e-4eaf-8139-8a3b3c715ed6",
+      "name": "La Tropicale",
+      "name_en": "Caramelised banana crêpe",
+      "description": "Crêpe, banane caramélisée, caramel maison et glace vanille.\n\nCrêpe, caramelised banana, homemade caramel and vanilla ice cream.",
+      "category_id": "dacec9be-da8f-4e4f-837c-a7d75024183e",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "b859c73a-96ac-4793-989e-d18934172912",
+      "name": "La Créole",
+      "name_en": "Roasted pineapple & coconut crêpe",
+      "description": "Crêpe, ananas rôti, noix de coco toastée et caramel à la vanille.\n\nCrêpe, roasted pineapple, toasted coconut and vanilla caramel.",
+      "category_id": "dacec9be-da8f-4e4f-837c-a7d75024183e",
+      "price": 290,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "486c3673-06dc-4134-a70a-27a2a06cff8e",
+      "name": "Carrot Cake",
+      "name_en": "Carrot Cake",
+      "description": "Gâteau aux carottes, épices et cream cheese.\n\nCarrot cake with spices and cream cheese.",
+      "category_id": "ca26b836-92d0-450e-bc69-fb737ba0610c",
+      "price": 190,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "d6258549-afd4-4d9e-8ec2-45d1fadba781",
+      "name": "Banana Bread",
+      "name_en": "Banana Bread",
+      "description": "Cake à la banane, noix et épices.\n\nBanana bread with nuts and spices.",
+      "category_id": "ca26b836-92d0-450e-bc69-fb737ba0610c",
+      "price": 200,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "31e2b1dc-2889-4ad7-b06d-4957c8c1b0fc",
+      "name": "Gâteau au chocolat",
+      "name_en": "Chocolate cake",
+      "description": "Moelleux au chocolat, cœur fondant.\n\nChocolate cake with a melting center.",
+      "category_id": "ca26b836-92d0-450e-bc69-fb737ba0610c",
+      "price": 250,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "7a477475-e431-4221-8283-87f25fe53da0",
+      "name": "Assortiment de tapas mauricien",
+      "name_en": "Mauritian tapas platter",
+      "description": "Samoussas aux légumes, gâteaux piments, Poullet croustillant et beignets de poisson croustillants, accompagnés d’un chutney de tomates maison.\n\nVegetable samosas, chilli cakes, taro fritters and fish fritters, served with homemade tomato chutney.",
+      "category_id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "price": 490,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "a75c3bee-1735-4145-ab24-7f2915d200af",
+      "name": "Planche de charcuterie & fromages",
+      "name_en": "Charcuterie & cheese board",
+      "description": "Sélection de charcuteries, fromages affinés, fruits secs, olives et condiments maison.\n\nSelection of cured meats, aged cheeses, dried fruits, olives and homemade condiments.",
+      "category_id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "price": 990,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "a37a9145-88f7-4236-bd2d-e7958c31212b",
+      "name": "Tropical Roll",
+      "name_en": "Tropical Roll",
+      "description": "Crevettes tempura, avocat, mangue, sauce passion.\n\nTempura prawns, avocado, mango, passion fruit sauce.",
+      "category_id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "price": 550,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "b1c693fe-58b6-42c9-b42d-9d3ca7542bf8",
+      "name": "Salmon Fresh Roll",
+      "name_en": "Salmon Fresh Roll",
+      "description": "Saumon mariné, concombre, cream cheese, agrumes, sésame.\n\nMarinated salmon, cucumber, cream cheese, citrus, sesame seeds.",
+      "category_id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "price": 590,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "fa20b115-af06-400a-82a0-e68a6840097c",
+      "name": "Mauritian Tuna Roll",
+      "name_en": "Mauritian Tuna Roll",
+      "description": "Thon snacké, pickles de légumes, oignon nouveau, sauce soja-coco légèrement relevée.\n\nSeared tuna, pickled vegetables, spring onions, lightly spiced soy-coconut sauce.",
+      "category_id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "price": 520,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "969809e7-adc2-4a6d-b3ef-8b9dc3ae58ea",
+      "name": "Brochettes poulet teriyaki",
+      "name_en": "Chicken teriyaki skewers",
+      "description": "Poulet mariné, sauce teriyaki, sésame, oignons nouveaux.\n\nMarinated chicken, teriyaki sauce, sesame seeds, spring onions.",
+      "category_id": "41e481c4-8ca1-4f4f-857d-5b6752b7261d",
+      "price": 350,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "7ace985f-1678-453f-9784-e5a7556b8d4f",
+      "name": "Poke Bowl Saumon",
+      "name_en": "Poke Bowl Salmon",
+      "description": "",
+      "category_id": "7f011afc-8dc8-4167-b782-1680cd334055",
+      "price": 790,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "ad77fcd6-307a-4d49-9841-9415ed928c78",
+      "name": "Entrecote grillé sauce chimichurri mauricienne",
+      "name_en": "Entrecote grille sauce chimichurri mauricienne",
+      "description": "",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 1250,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "67d1ba28-2b2a-4c21-9846-f6310c7cef50",
+      "name": "Pêche du jour",
+      "name_en": "Catch of the day",
+      "description": "",
+      "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
+      "price": 850,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "bbdef5f6-31f3-4012-acae-4b072cb191f9",
+      "name": "SALADE FAÇON GRECQUE",
+      "name_en": "Greek Salade",
+      "description": "",
+      "category_id": "ef8bec2e-1a52-41b6-b9b1-37dceee2e5ce",
+      "price": 450,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "80f5b971-8c49-47f2-a0f7-3a21385d0cba",
+      "name": "Glaces Rhum Raisin",
+      "name_en": "Rhum Raisin",
+      "description": "",
+      "category_id": "7124ae11-e8ba-41d7-b2f3-e795f6d523f6",
+      "price": 320,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "529b10a0-9936-484c-af8e-7c1f43b23803",
+      "name": "Panini jambon de poulet fromage",
+      "name_en": "Chicken ham & cheese panini",
+      "description": "Jambon de poulet, fromage fondant, tomate, roquette, sauce maison.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "23acec33-2e0f-440a-9de1-46daab8a2931",
+      "name": "Panini tomate mozzarella pesto maison",
+      "name_en": "Tomato mozzarella panini",
+      "description": "Mozzarella fondante, tomates fraîches, pesto de basilic maison, roquette, filet d'huile d'olive.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 420,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "6739b086-a6ca-4db3-9e62-b9749afab8ee",
+      "name": "Wrap au poulet tandoori",
+      "name_en": "Tandoori chicken wrap",
+      "description": "Poulet mariné au tandoori, crudités croquantes, sauce yaourt épicée.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "a8b6b9c7-de93-4024-9a2e-0318e6997969",
+      "name": "Baguette jambon fumé, burrata & tomates séchées",
+      "name_en": "Smoked ham baguette, burrata & sun-dried tomatoes",
+      "description": "Jambon fumé, burrata crémeuse, roquette, tomates séchées, huile d'olive et pesto maison.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 550,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "d72f8575-4972-42e5-bd1a-460d88804fed",
+      "name": "Baguette vindaye de poisson",
+      "name_en": "Fish vindaye baguette",
+      "description": "Poisson du jour en vindaye, oignons, piment, coriandre et crudités croquantes.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 390,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "243525ee-f906-4a93-bcb5-e2cd8d678c12",
+      "name": "Club sandwich",
+      "name_en": "Club sandwich",
+      "description": "Poulet grillé, bacon croustillant, œuf, tomate, salade, sauce maison.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 520,
+      "image": null,
+      "is_available": true
+    },
+    {
+      "id": "38d1026f-cde4-48fc-831f-cd0d28caff63",
+      "name": "Wrap à l’agneau",
+      "name_en": "lamb wrap",
+      "description": "Agneau mariné aux épices, crudités croquantes, oignons rouges, sauce yaourt à la menthe.",
+      "category_id": "3d3889c0-1e9a-4cdd-946c-65de28818e70",
+      "price": 450,
+      "image": null,
+      "is_available": true
+    }
+  ]
+}

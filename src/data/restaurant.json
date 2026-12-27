@@ -1,0 +1,22 @@
+{
+  "address": "Royal Road, Beau Vallon",
+  "phone": "+230 630 4242",
+  "whatsapp": "",
+  "email": "contact@B42mauritius.com",
+  "facebook": "",
+  "instagram": "",
+  "hours": [
+    {
+      "days": "Lundi au vendredi",
+      "time": ""
+    },
+    {
+      "days": "Samedi",
+      "time": ""
+    },
+    {
+      "days": "Dimanche",
+      "time": ""
+    }
+  ]
+}
