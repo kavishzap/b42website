@@ -31,7 +31,7 @@ def money(p): return 'Rs ' + f'{p:,}'.replace(',', ' ')
 def item(i, price=True, inline=False):
     fr, *en = [l.strip() for l in i['description'].split('\n') if l.strip()] or ['']
     en = EN.get(i['name'], ' '.join(en)); name, name_en = i['name'], i['name_en']; extra = ''
-    if name.endswith(' Roll'): extra = ' <span class="kind">Sushi · 8 pièces</span>'
+    if name.endswith(' Roll'): extra = ' <span class="kind">Hiro Sushi (8 pièces)</span>'
     if name in SERVES: extra, name_en = SERVES[name]; extra = f' <em>{extra}</em>'
     if en.rstrip('.').lower() == name_en.lower(): en = ''
     same = name_en.lower() == name.lower()

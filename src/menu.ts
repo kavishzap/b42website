@@ -49,7 +49,7 @@ export const SERVES: Record<string, number> = {
   'a643974b-462a-4f59-a3a8-bc24523fd0d5': 2, // L’Assiette du Pêcheur
 }
 
-const SUSHI = { fr: 'Sushi · 8 pièces', en: '8 pieces' }
+const SUSHI = { fr: 'Hiro Sushi (8 pièces)', en: '8 pieces' }
 
 /** A small label beside the name, saying what kind of dish it is and how many pieces. Kept here so that a menu import does not remove it. */
 export const KINDS: Record<string, { fr: string; en: string }> = {
