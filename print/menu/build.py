@@ -31,10 +31,12 @@ def money(p): return 'Rs ' + f'{p:,}'.replace(',', ' ')
 def item(i, price=True, inline=False):
     fr, *en = [l.strip() for l in i['description'].split('\n') if l.strip()] or ['']
     en = EN.get(i['name'], ' '.join(en)); name, name_en = i['name'], i['name_en']; extra = ''
+    if name.endswith(' Roll'): extra = ' <span class="kind">Sushi · 8 pièces</span>'
     if name in SERVES: extra, name_en = SERVES[name]; extra = f' <em>{extra}</em>'
     if en.rstrip('.').lower() == name_en.lower(): en = ''
     same = name_en.lower() == name.lower()
     tail = ('' if same else f'<b>{esc(name_en)}</b>') + ('' if same or not en else '. ') + esc(en)
+    if name.endswith(' Roll'): tail = '<b>8 pieces</b>. ' + tail
     return (f'<div class="dish"><div class="row"><h3>{esc(name)}{extra}</h3>' + (f'<span class="p">{money(i["price"])}</span>' if price else '') + '</div>'
             + (f'<p>{esc(fr)}{" " if fr else ""}<span class="en">{tail}</span></p></div>' if inline else '') + ('' if inline else (f'<p>{esc(fr)}</p>' if fr else '') + (f'<p class="en">{tail}</p>' if tail else '') + '</div>'))
 def items(l, **k): return ''.join(item(i, **k) for i in l)
@@ -151,6 +153,7 @@ h4 em{font-weight:500;text-transform:none;letter-spacing:.02em}h4 em:before{cont
 ul{list-style:none}.col ul{display:grid;grid-template-columns:1fr 1fr;gap:.6mm 5mm}.col li span{font-weight:600;text-transform:uppercase;font-size:9.6pt;display:block}.col li i{color:var(--grey);font-size:8.9pt;display:block;line-height:1.05}
 .col .sorb ul{grid-template-columns:1fr 1fr 1fr}
 .back .col{font-size:9.1pt}.back .en{font-size:8.6pt}
+.kind{display:inline-block;white-space:nowrap;margin-left:1.500mm;padding:.35mm 2.200mm;border-radius:9mm;background:var(--green);color:#fff;font-size:7.800pt;font-weight:700;letter-spacing:.07em;line-height:1.25;vertical-align:.35mm}
 .kids{border:.4mm solid var(--gold);border-radius:4mm;padding:4mm 4.500mm 2.400mm}.kids .set{position:absolute;right:20mm;top:1mm;font-size:17pt;font-weight:800;color:var(--ink)}
 .note{font-weight:600;font-size:10pt;margin-bottom:2mm}.note em{font-weight:500;color:var(--grey)}
 footer{position:absolute;left:13mm;right:13mm;bottom:9mm;border-top:.35mm solid var(--ink);padding-top:2.4mm;display:flex;justify-content:space-between;font-size:10pt;font-weight:500}footer b{color:var(--gold);text-transform:uppercase;letter-spacing:.06em}

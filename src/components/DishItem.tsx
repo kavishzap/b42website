@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { SERVES, type Dish } from '../menu'
+import { KINDS, SERVES, type Dish } from '../menu'
 
 export const rupees = (price: number) => `Rs\u00a0${price.toLocaleString('fr-FR', { maximumFractionDigits: 2 })}`
 
@@ -12,6 +12,7 @@ function shortName(name: string, sectionName: string) {
 export function DishItem({ dish, sectionName, hidePrice }: { dish: Dish; sectionName: string; hidePrice?: boolean }) {
   const [imageFailed, setImageFailed] = useState(false)
   const serves = SERVES[dish.id]
+  const kind = KINDS[dish.id]
   const name = shortName(dish.name, sectionName)
   const nameEn = dish.name_en.toLowerCase() === name.toLowerCase() ? '' : dish.name_en
   const [french, ...rest] = dish.description
@@ -27,7 +28,10 @@ export function DishItem({ dish, sectionName, hidePrice }: { dish: Dish; section
       )}
       <div className={dish.is_available ? 'txt' : 'txt off'}>
         <div className="row">
-          <h3>{name}</h3>
+          <h3>
+            {name}
+            {kind && <span className="kind">{kind.fr}</span>}
+          </h3>
           {hidePrice ? null : dish.price === null ? (
             <span className="price todo">Rs —</span>
           ) : (
@@ -48,6 +52,7 @@ export function DishItem({ dish, sectionName, hidePrice }: { dish: Dish; section
         {french && <p className="desc">{french}</p>}
         {(nameEn || english) && (
           <p className="desc en" lang="en">
+            {kind && <b>{kind.en}. </b>}
             {nameEn && <b>{nameEn}</b>}
             {nameEn && english && '. '}
             {english}

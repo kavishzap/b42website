@@ -49,6 +49,15 @@ export const SERVES: Record<string, number> = {
   'a643974b-462a-4f59-a3a8-bc24523fd0d5': 2, // L’Assiette du Pêcheur
 }
 
+const SUSHI = { fr: 'Sushi · 8 pièces', en: '8 pieces' }
+
+/** A small label beside the name, saying what kind of dish it is and how many pieces. Kept here so that a menu import does not remove it. */
+export const KINDS: Record<string, { fr: string; en: string }> = {
+  'a37a9145-88f7-4236-bd2d-e7958c31212b': SUSHI, // Tropical Roll
+  'b1c693fe-58b6-42c9-b42d-9d3ca7542bf8': SUSHI, // Salmon Fresh Roll
+  'fa20b115-af06-400a-82a0-e68a6840097c': SUSHI, // Mauritian Tuna Roll
+}
+
 const items: Dish[] = data.items
 
 export const sections: Section[] = data.categories

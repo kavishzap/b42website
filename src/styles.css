@@ -159,6 +159,7 @@ li:hover h3{color:var(--green)}
 .price.todo{background:none;padding-right:0}
 .desc{color:var(--soft);font-size:15px;margin-top:5px;line-height:1.5}
 .desc.en{font-style:italic;font-size:14px}.en b{font-weight:500}
+.kind{display:inline-block;white-space:nowrap;margin-left:10px;padding:1px 11px;border-radius:99px;background:var(--green);color:var(--paper);font:600 13px/1.6 var(--sans);vertical-align:2px}
 .serves{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 7px;margin:7px 0 3px;padding:4px 14px 4px 11px;border-radius:99px;background:var(--green);color:var(--paper);font-size:15px;font-weight:600}
 .serves svg{width:21px;height:18px}
 .serves i{font-weight:400}
