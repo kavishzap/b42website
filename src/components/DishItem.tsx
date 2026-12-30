@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { SERVES, type Dish } from '../menu'
 
-const rupees = (price: number) => `Rs\u00a0${price.toLocaleString('fr-FR', { maximumFractionDigits: 2 })}`
+export const rupees = (price: number) => `Rs\u00a0${price.toLocaleString('fr-FR', { maximumFractionDigits: 2 })}`
 
 /** "Glaces Chocolat" under "Glaces" reads as "Chocolat". */
 function shortName(name: string, sectionName: string) {
@@ -9,7 +9,7 @@ function shortName(name: string, sectionName: string) {
   return name.toLowerCase().startsWith(prefix.toLowerCase()) ? name.slice(prefix.length) : name
 }
 
-export function DishItem({ dish, sectionName }: { dish: Dish; sectionName: string }) {
+export function DishItem({ dish, sectionName, hidePrice }: { dish: Dish; sectionName: string; hidePrice?: boolean }) {
   const [imageFailed, setImageFailed] = useState(false)
   const serves = SERVES[dish.id]
   const name = shortName(dish.name, sectionName)
@@ -28,7 +28,7 @@ export function DishItem({ dish, sectionName }: { dish: Dish; sectionName: strin
       <div className={dish.is_available ? 'txt' : 'txt off'}>
         <div className="row">
           <h3>{name}</h3>
-          {dish.price === null ? (
+          {hidePrice ? null : dish.price === null ? (
             <span className="price todo">Rs —</span>
           ) : (
             <span className="price">{rupees(dish.price)}</span>

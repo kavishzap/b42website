@@ -15,11 +15,20 @@ export type Dish = {
 
 export type Service = 'lunch' | 'dinner'
 
-export type Section = { id: string; name: string; services: Service[]; note?: { fr: string; en: string }; dishes: Dish[] }
+export type Section = { id: string; name: string; services: Service[]; note?: { fr: string; en: string }; setPrice?: number; dishes: Dish[] }
 
 /** Shown under the category title. Kept here so that a menu import does not remove it. */
 const NOTES: Record<string, Section['note']> = {
   '7124ae11-e8ba-41d7-b2f3-e795f6d523f6': { fr: '3 boules', en: '3 scoops' }, // Glaces
+  '2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51': { fr: 'Jusqu’à 12 ans. Un plat au choix + une glace', en: 'Up to 12 years old. One dish of your choice + one ice cream' }, // Les petits gourmands
+}
+
+/**
+ * Set menus: one price beside the category title, and none beside each dish.
+ * Kept here so that a menu import does not remove it.
+ */
+const SET_PRICES: Record<string, number> = {
+  '2d7d31c5-aeb5-4b38-b4fe-3a6980d30d51': 395, // Les petits gourmands: one dish and one ice cream
 }
 
 /**
@@ -47,6 +56,7 @@ export const sections: Section[] = data.categories
     id: `cat-${i}`,
     name: category.name,
     note: NOTES[category.id],
+    setPrice: SET_PRICES[category.id],
     services: ONLY[category.id] ? [ONLY[category.id]] : (['lunch', 'dinner'] as Service[]),
     dishes: items.filter((dish) => dish.category_id === category.id),
   }))

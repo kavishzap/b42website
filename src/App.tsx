@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { MobileMenu, SideMenu } from './components/CategoryMenu'
-import { DishItem } from './components/DishItem'
+import { DishItem, rupees } from './components/DishItem'
 import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
 import { LogoSprite } from './components/Logo'
@@ -47,7 +47,13 @@ export function App() {
           <ServiceSwitch value={service} onChange={changeService} />
           {sections.map((section) => (
             <section key={section.id} id={section.id} hidden={!section.services.includes(service)}>
-              <h2>{section.name}</h2>
+              {section.setPrice ? (
+                <h2 className="set">
+                  {section.name} <span className="price">{rupees(section.setPrice)}</span>
+                </h2>
+              ) : (
+                <h2>{section.name}</h2>
+              )}
               {section.note && (
                 <p className="section-note">
                   {section.note.fr} <i lang="en">/ {section.note.en}</i>
@@ -55,7 +61,7 @@ export function App() {
               )}
               <ul>
                 {section.dishes.map((dish) => (
-                  <DishItem key={dish.id} dish={dish} sectionName={section.name} />
+                  <DishItem key={dish.id} dish={dish} sectionName={section.name} hidePrice={!!section.setPrice} />
                 ))}
               </ul>
             </section>
