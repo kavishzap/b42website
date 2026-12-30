@@ -18,6 +18,8 @@ npm run dev
 | Address, phone, email, opening hours, social links | `src/data/restaurant.json` |
 | Dishes and prices | `src/data/menu.json` |
 | Category names and order | `CATEGORIES` in `scripts/import-menu.mjs`, then import again |
+| Categories served only at lunch or dinner | `ONLY` in `src/menu.ts` |
+| Dishes for several people | `SERVES` in `src/menu.ts` |
 | Colours and layout | `src/styles.css` |
 
 Empty opening hours show "À compléter". Empty WhatsApp and social links are hidden.

@@ -1,7 +1,7 @@
 :root{color-scheme:light;--green:#3e5645;--deep:#2b3e31;--sand:#d6c7a1;--paper:#f4eedf;--ink:#22322a;--soft:#53645a;
 --serif:"Cormorant Garamond",Garamond,Georgia,serif;--sans:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:0}
+html{scroll-behavior:smooth;scroll-padding-top:44px}
 body{margin:0;background:var(--green);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
 img,svg{max-width:100%;display:block}
 h1,h2,h3,p,ul{margin:0;padding:0}
@@ -44,6 +44,26 @@ h1{font-size:clamp(34px,6vw,52px)}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 @keyframes drift{to{transform:translateX(-50%)}}
 
+/* Photos */
+.photo{display:block;overflow:hidden;border-radius:18px;aspect-ratio:4/5;background:#ffffff12}
+.photo img{width:100%;height:100%;object-fit:cover}
+.places{background:var(--deep);color:var(--sand);padding:clamp(36px,5vw,64px) 0 clamp(64px,8vw,112px)}
+.places h2{width:min(1180px,100% - 40px);margin:0 auto clamp(24px,3vw,40px);padding:0;border:0;color:inherit}
+.rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;width:min(1180px,100% - 40px);margin:0 auto}
+.places figure{margin:0}
+.places figure:nth-child(2){margin-top:56px}
+.places h3{margin-top:18px;font:500 27px/1.15 var(--serif)}
+.places figcaption p{margin-top:6px;max-width:34ch;opacity:.85}
+/* Photos that slide sideways while scrolling down (see useSideScroll) */
+.places.pinned{height:calc(var(--stage,100svh) + var(--distance,0px));padding:0}
+.pinned .stage{position:sticky;top:calc((100svh - var(--stage,100svh))/2);overflow:clip;padding:clamp(36px,5vw,64px) 0 clamp(64px,8vw,112px)}
+.pinned .rail{display:flex;width:max-content;margin:0;padding:0 max(20px,calc((100vw - 1180px)/2));overflow:visible;will-change:transform}
+.places.pinned figure{flex:none;width:min(375px,calc((100vw - 96px)/3),calc((100svh - 250px)*.8))}
+@supports(animation-timeline:view()){
+ .photo img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+}
+@keyframes settle{from{transform:scale(1.14)}}
+
 /* Categories: side panel on desktop, floating button and sheet on phones */
 .page{display:grid;grid-template-columns:270px minmax(0,1fr);background:var(--paper)}
 .side{background:var(--deep);color:var(--sand)}
@@ -70,7 +90,17 @@ h1{font-size:clamp(34px,6vw,52px)}
 #menu{max-width:1120px;width:100%;margin-inline:auto;padding:26px clamp(20px,4vw,60px) 70px}
 section{padding-top:44px}
 h2{font-size:clamp(33px,3.4vw,42px);color:var(--green)}
-section h2{padding-bottom:12px;border-bottom:1px solid #3e564580}
+#menu{scroll-margin-top:-44px}
+.switch{position:sticky;top:0;z-index:3;margin:0 -8px;padding:12px 8px;border:0;background:var(--paper)}
+.switch legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.switch div{display:grid;grid-template-columns:1fr 1fr;max-width:340px;padding:4px;border-radius:99px;background:#3e56451f}
+.switch label{position:relative}
+.switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.switch span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:99px;color:var(--green);font-size:17px;font-weight:600;transition:background .2s,color .2s}
+.switch input:checked+span{background:var(--green);color:var(--paper)}
+.switch input:focus-visible+span{outline:3px solid var(--green);outline-offset:3px}
+.switch svg{width:19px;height:19px}
+#menu h2{padding-bottom:12px;border-bottom:1px solid #3e564580}
 .section-note{margin-top:12px;color:var(--soft);font-size:16px}
 ul{list-style:none}
 main ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
@@ -85,6 +115,9 @@ li:hover h3{color:var(--green)}
 .price.todo{background:none;padding-right:0}
 .desc{color:var(--soft);font-size:15px;margin-top:5px;line-height:1.5}
 .desc.en{font-style:italic;font-size:14px}.en b{font-weight:500}
+.serves{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 7px;margin:7px 0 3px;padding:4px 14px 4px 11px;border-radius:99px;background:var(--green);color:var(--paper);font-size:15px;font-weight:600}
+.serves svg{width:21px;height:18px}
+.serves i{font-weight:400}
 .tag{display:inline-block;margin-top:8px;padding:2px 12px;border-radius:99px;font-size:14px;font-weight:500;background:var(--green);color:var(--paper)}
 .off h3,.off .price{text-decoration:line-through;opacity:.65}
 .off .tag{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
@@ -116,7 +149,8 @@ footer .todo{opacity:1;border-bottom:1px dashed}
 @media(max-width:820px){
  .page{grid-template-columns:minmax(0,1fr)}
  .side{display:none}
- #menu{padding-top:6px}
+ #menu{padding-top:10px}
+ .switch div{max-width:none}
  #menu{padding-bottom:110px}
  .dock{position:fixed;z-index:5;inset:auto 0 0;display:flex;justify-content:center;padding:44px 20px max(16px,env(safe-area-inset-bottom));background:linear-gradient(#f4eedf00,var(--paper) 62%);pointer-events:none;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .3s,transform .35s,visibility .35s}
  .dock.on{opacity:1;visibility:visible;transform:none}
@@ -128,6 +162,12 @@ footer .todo{opacity:1;border-bottom:1px dashed}
  #open .label small{font-size:13px;font-weight:400;opacity:.8}
  #open .label span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;animation:swap .3s ease}
  #open .chevron{flex:none;width:14px;height:8px}
+ .rail{display:flex;gap:14px;width:auto;padding:0 20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none}
+ .rail::-webkit-scrollbar{display:none}
+ .places figure{flex:0 0 min(78%,380px);scroll-snap-align:start}
+ .places figure:nth-child(2){margin-top:0}
+ .pinned .rail{padding:0 20px}
+ .places.pinned figure{width:min(calc((100vw - 40px)*.78),380px)}
  .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}
  .brand{grid-column:1/-1}
 }
@@ -136,4 +176,4 @@ footer .todo{opacity:1;border-bottom:1px dashed}
  html{scroll-behavior:auto}
  *,*::before{animation:none!important;transition:none!important}
 }
-@media print{.anim li{opacity:1;transform:none}.hero{min-height:0}.side,.dock,.sky{display:none}.page{display:block}}
+@media print{.anim li{opacity:1;transform:none}.hero{min-height:0}.side,.dock,.switch,.sky,.places{display:none}.page{display:block}}

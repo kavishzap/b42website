@@ -1,37 +1,43 @@
 import { useRef } from 'react'
-import { sections } from '../menu'
+import { sections, type Service } from '../menu'
 import { Logo } from './Logo'
 
-function CategoryList({ currentId }: { currentId: string | null }) {
+const TITLES: Record<Service, string> = { lunch: 'Lunch menu', dinner: 'Dinner menu' }
+
+type Props = { currentId: string | null; service: Service }
+
+function CategoryList({ currentId, service }: Props) {
   return (
     <ul className="cats">
-      {sections.map(({ id, name }) => (
-        <li key={id}>
-          <a href={`#${id}`} aria-current={id === currentId ? 'true' : undefined}>
-            {name}
-          </a>
-        </li>
-      ))}
+      {sections
+        .filter((section) => section.services.includes(service))
+        .map(({ id, name }) => (
+          <li key={id}>
+            <a href={`#${id}`} aria-current={id === currentId ? 'true' : undefined}>
+              {name}
+            </a>
+          </li>
+        ))}
     </ul>
   )
 }
 
 /** Desktop: panel fixed on the left. */
-export function SideMenu({ currentId }: { currentId: string | null }) {
+export function SideMenu({ currentId, service }: Props) {
   return (
     <div className="side">
       <nav aria-label="Catégories de la carte">
         <a href="#top" aria-label="Haut de page">
           <Logo />
         </a>
-        <CategoryList currentId={currentId} />
+        <CategoryList currentId={currentId} service={service} />
       </nav>
     </div>
   )
 }
 
 /** Phones: floating button that opens the category list. */
-export function MobileMenu({ currentId, visible }: { currentId: string | null; visible: boolean }) {
+export function MobileMenu({ currentId, service, visible }: Props & { visible: boolean }) {
   const sheet = useRef<HTMLDialogElement>(null)
   const current = sections.find((section) => section.id === currentId)
 
@@ -45,7 +51,7 @@ export function MobileMenu({ currentId, visible }: { currentId: string | null; v
             </svg>
           </span>
           <span className="label">
-            <small>La carte</small>
+            <small>{TITLES[service]}</small>
             <span key={current?.id}>{current?.name ?? 'Choisir une catégorie'}</span>
           </span>
           <svg className="chevron" viewBox="0 0 14 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -64,12 +70,12 @@ export function MobileMenu({ currentId, visible }: { currentId: string | null; v
         }}
       >
         <header>
-          <h2 id="sheet-title">La carte</h2>
+          <h2 id="sheet-title">{TITLES[service]}</h2>
           <button type="button" aria-label="Fermer">
             ×
           </button>
         </header>
-        <CategoryList currentId={currentId} />
+        <CategoryList currentId={currentId} service={service} />
       </dialog>
     </>
   )

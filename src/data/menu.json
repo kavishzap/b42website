@@ -206,7 +206,7 @@
       "name_en": "Beef tagliata with rocket & Parmesan shavings",
       "description": "Bœuf grillé en fines tranches, purée onctueuse de patate douce, petits légumes de saison.\n\nThinly sliced grilled beef, silky sweet potato purée, seasonal vegetables.",
       "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
-      "price": 850,
+      "price": 900,
       "image": null,
       "is_available": true
     },
@@ -623,8 +623,8 @@
     {
       "id": "67d1ba28-2b2a-4c21-9846-f6310c7cef50",
       "name": "Pêche du jour",
-      "name_en": "Catch of the day",
-      "description": "",
+      "name_en": "Grilled fish fillet",
+      "description": "Filet de poisson du jour grillé, ratatouille de légumes, purée de gros pois safrané, sauce beurre citronné.\n\nGrilled catch of the day, vegetable ratatouille, saffron butterbean purée, lemon butter sauce.",
       "category_id": "f973f111-1b1a-4e05-b83c-23af3e868220",
       "price": 850,
       "image": null,

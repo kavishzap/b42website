@@ -1,25 +1,38 @@
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { MobileMenu, SideMenu } from './components/CategoryMenu'
 import { DishItem } from './components/DishItem'
 import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
 import { LogoSprite } from './components/Logo'
-import { sections } from './menu'
+import { Places } from './components/Places'
+import { ServiceSwitch } from './components/ServiceSwitch'
+import { firstService, sections, type Service } from './menu'
 import { useMenuScroll } from './useMenuScroll'
 
 export function App() {
   const menu = useRef<HTMLElement>(null)
+  const [service, setService] = useState(() => firstService(window.location.hash))
   const { currentId, inMenu } = useMenuScroll(menu)
+
+  /** Categories appear or disappear, so a visitor already in the menu goes back to its start. */
+  const changeService = (next: Service) => {
+    flushSync(() => setService(next))
+    const top = menu.current?.offsetTop ?? 0
+    if (window.scrollY > top) window.scrollTo({ top, behavior: 'instant' })
+  }
 
   return (
     <>
       <LogoSprite />
       <Hero />
+      <Places />
       <div className="page">
-        <SideMenu currentId={currentId} />
+        <SideMenu currentId={currentId} service={service} />
         <main id="menu" ref={menu}>
+          <ServiceSwitch value={service} onChange={changeService} />
           {sections.map((section) => (
-            <section key={section.id} id={section.id}>
+            <section key={section.id} id={section.id} hidden={!section.services.includes(service)}>
               <h2>{section.name}</h2>
               {section.note && (
                 <p className="section-note">
@@ -35,7 +48,7 @@ export function App() {
           ))}
         </main>
       </div>
-      <MobileMenu currentId={currentId} visible={inMenu} />
+      <MobileMenu currentId={currentId} service={service} visible={inMenu} />
       <Footer />
     </>
   )

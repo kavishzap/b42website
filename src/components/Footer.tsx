@@ -1,3 +1,4 @@
+import { mapUrl, telUrl } from '../contact'
 import restaurant from '../data/restaurant.json'
 import { Logo } from './Logo'
 
@@ -14,7 +15,6 @@ function Line({ label, value, href }: { label: string; value: string; href?: str
 
 export function Footer() {
   const { address, phone, whatsapp, email, facebook, instagram, hours } = restaurant
-  const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`B42 ${address}`)}`
 
   return (
     <footer>
@@ -27,8 +27,8 @@ export function Footer() {
         <div>
           <h2>Nous trouver</h2>
           <ul>
-            <Line label="Adresse" value={address} href={map} />
-            <Line label="Téléphone" value={phone} href={`tel:+${digits(phone)}`} />
+            <Line label="Adresse" value={address} href={mapUrl} />
+            <Line label="Téléphone" value={phone} href={telUrl} />
             {whatsapp && <Line label="WhatsApp" value={whatsapp} href={`https://wa.me/${digits(whatsapp)}`} />}
             <Line label="E-mail" value={email} href={`mailto:${email}`} />
             {facebook && <Line label="Suivez-nous" value="Facebook" href={facebook} />}
