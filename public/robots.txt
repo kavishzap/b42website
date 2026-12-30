@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://b42mauritius.com/sitemap.xml

@@ -20,6 +20,8 @@ npm run dev
 | Category names and order | `CATEGORIES` in `scripts/import-menu.mjs`, then import again |
 | Categories served only at lunch or dinner | `ONLY` in `src/menu.ts` |
 | Dishes for several people | `SERVES` in `src/menu.ts` |
+| Google title and description | `index.html` |
+| Facts for Google (address, hours, prices) | Built from `src/data/restaurant.json` and the menu by `src/seo.ts` |
 | Colours and layout | `src/styles.css` |
 
 Empty opening hours show "À compléter". Empty WhatsApp and social links are hidden.

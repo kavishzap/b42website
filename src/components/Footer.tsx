@@ -21,7 +21,10 @@ export function Footer() {
       <div className="cols">
         <div className="brand">
           <Logo />
-          <p>Cuisine du monde aux accents mauriciens.</p>
+          <p>Restaurant à Beau Vallon, près de Mahébourg, à l’île Maurice. Cuisine du monde aux accents mauriciens.</p>
+          <p className="desc-en" lang="en">
+            Restaurant in Beau Vallon, near Mahebourg, Mauritius.
+          </p>
           <p className="note">Allergie ou régime particulier ? Prévenez notre équipe avant de commander.</p>
         </div>
         <div>

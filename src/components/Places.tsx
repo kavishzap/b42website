@@ -14,7 +14,7 @@ const PLACES = [
   {
     name: 'La terrasse',
     text: 'Une table au bord du jardin, à l’ombre du palmier.',
-    alt: 'Table dressée sur la terrasse en bois, face au jardin et à un palmier',
+    alt: 'Table dressée sur la terrasse en bois du restaurant B42 à Beau Vallon, face au jardin et à un palmier',
     small: terrasseSmall,
     large: terrasse,
   },

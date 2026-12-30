@@ -9,11 +9,12 @@ export function useSideScroll(
   stage: RefObject<HTMLElement | null>,
   track: RefObject<HTMLElement | null>,
 ) {
-  const [pinned, setPinned] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches)
+  const [pinned, setPinned] = useState(true)
 
   useLayoutEffect(() => {
     const motion = matchMedia('(prefers-reduced-motion: reduce)')
     const update = () => setPinned(!motion.matches)
+    update()
     motion.addEventListener('change', update)
     return () => motion.removeEventListener('change', update)
   }, [])

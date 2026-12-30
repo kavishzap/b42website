@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { MobileMenu, SideMenu } from './components/CategoryMenu'
 import { DishItem } from './components/DishItem'
@@ -12,8 +12,22 @@ import { useMenuScroll } from './useMenuScroll'
 
 export function App() {
   const menu = useRef<HTMLElement>(null)
-  const [service, setService] = useState(() => firstService(window.location.hash))
+  const [service, setService] = useState<Service>('lunch')
   const { currentId, inMenu } = useMenuScroll(menu)
+
+  /** A link to a category served only at dinner opens the dinner menu, then goes to that category. */
+  const linked = useRef('')
+  useLayoutEffect(() => {
+    const { hash } = window.location
+    if (firstService(hash) === 'lunch') return
+    linked.current = hash.slice(1)
+    setService('dinner')
+  }, [])
+  useEffect(() => {
+    if (service !== 'dinner' || !linked.current) return
+    document.getElementById(linked.current)?.scrollIntoView({ behavior: 'instant' })
+    linked.current = ''
+  }, [service])
 
   /** Categories appear or disappear, so a visitor already in the menu goes back to its start. */
   const changeService = (next: Service) => {
